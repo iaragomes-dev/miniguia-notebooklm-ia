@@ -137,8 +137,6 @@ Este projeto demonstrou como a Inteligência Artificial pode ser uma poderosa al
 
 📌 **Repositório GitHub:**  https://github.com/iaragomes-dev/miniguia-notebooklm-ia
 
-📌 **Descrição para a DIO:**
-> Projeto focado no uso de Inteligência Artificial e NotebookLM para criação de um miniguia de estudos com curadoria de fontes, engenharia de prompts e organização do conhecimento.Substituição de empregos
 
 📖 Glossário
 IA (Inteligência Artificial): Sistemas que simulam inteligência humana
